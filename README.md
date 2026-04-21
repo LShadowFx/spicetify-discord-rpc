@@ -93,6 +93,16 @@ taskkill /F /IM spicetify-rpc.exe
 
 ---
 
+## 🌸 Discover Lycoris
+
+If you enjoy my work, check out my main project: **[Lycoris](https://discord.gg/zTaGmaYJVq)**.
+
+Lycoris is a powerful, multi-lingual Discord bot (available in 6 languages) designed to take your server to the next level. It features a complete modern dashboard, advanced music systems without restrictions, economy, utility, and reliable moderation tools to keep your community organized and entertained.
+
+[![Join Support Server](https://img.shields.io/badge/Join_Lycoris_Server-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/zTaGmaYJVq)
+
+---
+
 <div align="center">
   Made with ☕ by <a href="https://github.com/LShadowFx">Shadow</a>
 </div>
