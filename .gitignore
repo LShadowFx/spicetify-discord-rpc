@@ -1,0 +1,14 @@
+# Binaries
+*.exe
+*.exe~
+
+# Go build artifacts
+sidecar/spicetify-rpc.exe
+
+# User-specific config (generated at runtime)
+sidecar/config.json
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
